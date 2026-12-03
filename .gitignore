@@ -1,0 +1,12 @@
+/.local/
+/dist/
+/.gradle/
+**/build/
+/local.properties
+/.idea/
+*.iml
+*.keystore
+*.jks
+*.p12
+*.pem
+*.hprof

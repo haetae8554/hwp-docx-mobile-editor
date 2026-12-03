@@ -1,0 +1,15 @@
+<resources>
+    <string name="app_name">HWP &amp; DOCX Mobile Editor</string>
+    <string name="reading_status">%1$s  ·  %2$s%3$s</string>
+    <string name="block_count">%1$d개 본문 구간</string>
+    <string name="match_count">검색 결과 %1$d개</string>
+    <style name="AppTheme" parent="android:style/Theme.Material.Light.NoActionBar">
+        <item name="android:fontFamily">sans</item>
+        <item name="android:colorAccent">#285E50</item>
+        <item name="android:windowLightStatusBar">true</item>
+        <item name="android:statusBarColor">#F7F6F0</item>
+        <item name="android:navigationBarColor">#F7F6F0</item>
+        <item name="android:windowBackground">#F7F6F0</item>
+        <item name="android:windowActionModeOverlay">true</item>
+    </style>
+</resources>

@@ -1,0 +1,1194 @@
+[
+  {
+    "component": "androidx.databinding:databinding-common",
+    "version": "8.12.0",
+    "declaredLicense": [
+      "The Apache Software License, Version 2.0"
+    ],
+    "packagedInApk": false,
+    "licenseSource": "https://dl.google.com/dl/android/maven2/androidx/databinding/databinding-common/8.12.0/databinding-common-8.12.0.pom"
+  },
+  {
+    "component": "androidx.databinding:databinding-compiler-common",
+    "version": "8.12.0",
+    "declaredLicense": [
+      "The Apache Software License, Version 2.0"
+    ],
+    "packagedInApk": false,
+    "licenseSource": "https://dl.google.com/dl/android/maven2/androidx/databinding/databinding-compiler-common/8.12.0/databinding-compiler-common-8.12.0.pom"
+  },
+  {
+    "component": "com.android.application:com.android.application.gradle.plugin",
+    "version": "8.12.0",
+    "declaredLicense": [
+      "The Apache Software License, Version 2.0"
+    ],
+    "packagedInApk": false,
+    "licenseSource": "https://dl.google.com/dl/android/maven2/com/android/application/com.android.application.gradle.plugin/8.12.0/com.android.application.gradle.plugin-8.12.0.pom"
+  },
+  {
+    "component": "com.android.databinding:baseLibrary",
+    "version": "8.12.0",
+    "declaredLicense": [
+      "The Apache Software License, Version 2.0"
+    ],
+    "packagedInApk": false,
+    "licenseSource": "https://dl.google.com/dl/android/maven2/com/android/databinding/baseLibrary/8.12.0/baseLibrary-8.12.0.pom"
+  },
+  {
+    "component": "com.android.tools.analytics-library:crash",
+    "version": "31.12.0",
+    "declaredLicense": [
+      "The Apache Software License, Version 2.0"
+    ],
+    "packagedInApk": false,
+    "licenseSource": "https://dl.google.com/dl/android/maven2/com/android/tools/analytics-library/crash/31.12.0/crash-31.12.0.pom"
+  },
+  {
+    "component": "com.android.tools.analytics-library:protos",
+    "version": "31.12.0",
+    "declaredLicense": [
+      "The Apache Software License, Version 2.0"
+    ],
+    "packagedInApk": false,
+    "licenseSource": "https://dl.google.com/dl/android/maven2/com/android/tools/analytics-library/protos/31.12.0/protos-31.12.0.pom"
+  },
+  {
+    "component": "com.android.tools.analytics-library:shared",
+    "version": "31.12.0",
+    "declaredLicense": [
+      "The Apache Software License, Version 2.0"
+    ],
+    "packagedInApk": false,
+    "licenseSource": "https://dl.google.com/dl/android/maven2/com/android/tools/analytics-library/shared/31.12.0/shared-31.12.0.pom"
+  },
+  {
+    "component": "com.android.tools.analytics-library:tracker",
+    "version": "31.12.0",
+    "declaredLicense": [
+      "The Apache Software License, Version 2.0"
+    ],
+    "packagedInApk": false,
+    "licenseSource": "https://dl.google.com/dl/android/maven2/com/android/tools/analytics-library/tracker/31.12.0/tracker-31.12.0.pom"
+  },
+  {
+    "component": "com.android.tools.build.jetifier:jetifier-core",
+    "version": "1.0.0-beta10",
+    "declaredLicense": [
+      "The Apache Software License, Version 2.0"
+    ],
+    "packagedInApk": false,
+    "licenseSource": "https://dl.google.com/dl/android/maven2/com/android/tools/build/jetifier/jetifier-core/1.0.0-beta10/jetifier-core-1.0.0-beta10.pom"
+  },
+  {
+    "component": "com.android.tools.build.jetifier:jetifier-processor",
+    "version": "1.0.0-beta10",
+    "declaredLicense": [
+      "The Apache Software License, Version 2.0"
+    ],
+    "packagedInApk": false,
+    "licenseSource": "https://dl.google.com/dl/android/maven2/com/android/tools/build/jetifier/jetifier-processor/1.0.0-beta10/jetifier-processor-1.0.0-beta10.pom"
+  },
+  {
+    "component": "com.android.tools.build:aapt2-proto",
+    "version": "8.12.0-13700139",
+    "declaredLicense": [
+      "The Apache Software License, Version 2.0"
+    ],
+    "packagedInApk": false,
+    "licenseSource": "https://dl.google.com/dl/android/maven2/com/android/tools/build/aapt2-proto/8.12.0-13700139/aapt2-proto-8.12.0-13700139.pom"
+  },
+  {
+    "component": "com.android.tools.build:aaptcompiler",
+    "version": "8.12.0",
+    "declaredLicense": [
+      "The Apache Software License, Version 2.0"
+    ],
+    "packagedInApk": false,
+    "licenseSource": "https://dl.google.com/dl/android/maven2/com/android/tools/build/aaptcompiler/8.12.0/aaptcompiler-8.12.0.pom"
+  },
+  {
+    "component": "com.android.tools.build:apksig",
+    "version": "8.12.0",
+    "declaredLicense": [
+      "The Apache Software License, Version 2.0"
+    ],
+    "packagedInApk": false,
+    "licenseSource": "https://dl.google.com/dl/android/maven2/com/android/tools/build/apksig/8.12.0/apksig-8.12.0.pom"
+  },
+  {
+    "component": "com.android.tools.build:apkzlib",
+    "version": "8.12.0",
+    "declaredLicense": [
+      "The Apache Software License, Version 2.0"
+    ],
+    "packagedInApk": false,
+    "licenseSource": "https://dl.google.com/dl/android/maven2/com/android/tools/build/apkzlib/8.12.0/apkzlib-8.12.0.pom"
+  },
+  {
+    "component": "com.android.tools.build:builder-model",
+    "version": "8.12.0",
+    "declaredLicense": [
+      "The Apache Software License, Version 2.0"
+    ],
+    "packagedInApk": false,
+    "licenseSource": "https://dl.google.com/dl/android/maven2/com/android/tools/build/builder-model/8.12.0/builder-model-8.12.0.pom"
+  },
+  {
+    "component": "com.android.tools.build:builder-test-api",
+    "version": "8.12.0",
+    "declaredLicense": [
+      "The Apache Software License, Version 2.0"
+    ],
+    "packagedInApk": false,
+    "licenseSource": "https://dl.google.com/dl/android/maven2/com/android/tools/build/builder-test-api/8.12.0/builder-test-api-8.12.0.pom"
+  },
+  {
+    "component": "com.android.tools.build:builder",
+    "version": "8.12.0",
+    "declaredLicense": [
+      "The Apache Software License, Version 2.0"
+    ],
+    "packagedInApk": false,
+    "licenseSource": "https://dl.google.com/dl/android/maven2/com/android/tools/build/builder/8.12.0/builder-8.12.0.pom"
+  },
+  {
+    "component": "com.android.tools.build:bundletool",
+    "version": "1.18.1",
+    "declaredLicense": [
+      "The Apache Software License, Version 2.0"
+    ],
+    "packagedInApk": false,
+    "licenseSource": "https://dl.google.com/dl/android/maven2/com/android/tools/build/bundletool/1.18.1/bundletool-1.18.1.pom"
+  },
+  {
+    "component": "com.android.tools.build:gradle-api",
+    "version": "8.12.0",
+    "declaredLicense": [
+      "The Apache Software License, Version 2.0"
+    ],
+    "packagedInApk": false,
+    "licenseSource": "https://dl.google.com/dl/android/maven2/com/android/tools/build/gradle-api/8.12.0/gradle-api-8.12.0.pom"
+  },
+  {
+    "component": "com.android.tools.build:gradle-settings-api",
+    "version": "8.12.0",
+    "declaredLicense": [
+      "The Apache Software License, Version 2.0"
+    ],
+    "packagedInApk": false,
+    "licenseSource": "https://dl.google.com/dl/android/maven2/com/android/tools/build/gradle-settings-api/8.12.0/gradle-settings-api-8.12.0.pom"
+  },
+  {
+    "component": "com.android.tools.build:gradle",
+    "version": "8.12.0",
+    "declaredLicense": [
+      "The Apache Software License, Version 2.0"
+    ],
+    "packagedInApk": false,
+    "licenseSource": "https://dl.google.com/dl/android/maven2/com/android/tools/build/gradle/8.12.0/gradle-8.12.0.pom"
+  },
+  {
+    "component": "com.android.tools.build:manifest-merger",
+    "version": "31.12.0",
+    "declaredLicense": [
+      "The Apache Software License, Version 2.0"
+    ],
+    "packagedInApk": false,
+    "licenseSource": "https://dl.google.com/dl/android/maven2/com/android/tools/build/manifest-merger/31.12.0/manifest-merger-31.12.0.pom"
+  },
+  {
+    "component": "com.android.tools.build:transform-api",
+    "version": "2.0.0-deprecated-use-gradle-api",
+    "declaredLicense": [
+      "The Apache Software License, Version 2.0"
+    ],
+    "packagedInApk": false,
+    "licenseSource": "https://dl.google.com/dl/android/maven2/com/android/tools/build/transform-api/2.0.0-deprecated-use-gradle-api/transform-api-2.0.0-deprecated-use-gradle-api.pom"
+  },
+  {
+    "component": "com.android.tools.ddms:ddmlib",
+    "version": "31.12.0",
+    "declaredLicense": [
+      "The Apache Software License, Version 2.0"
+    ],
+    "packagedInApk": false,
+    "licenseSource": "https://dl.google.com/dl/android/maven2/com/android/tools/ddms/ddmlib/31.12.0/ddmlib-31.12.0.pom"
+  },
+  {
+    "component": "com.android.tools.layoutlib:layoutlib-api",
+    "version": "31.12.0",
+    "declaredLicense": [
+      "The Apache Software License, Version 2.0"
+    ],
+    "packagedInApk": false,
+    "licenseSource": "https://dl.google.com/dl/android/maven2/com/android/tools/layoutlib/layoutlib-api/31.12.0/layoutlib-api-31.12.0.pom"
+  },
+  {
+    "component": "com.android.tools.lint:lint-model",
+    "version": "31.12.0",
+    "declaredLicense": [
+      "The Apache Software License, Version 2.0"
+    ],
+    "packagedInApk": false,
+    "licenseSource": "https://dl.google.com/dl/android/maven2/com/android/tools/lint/lint-model/31.12.0/lint-model-31.12.0.pom"
+  },
+  {
+    "component": "com.android.tools.lint:lint-typedef-remover",
+    "version": "31.12.0",
+    "declaredLicense": [
+      "The Apache Software License, Version 2.0"
+    ],
+    "packagedInApk": false,
+    "licenseSource": "https://dl.google.com/dl/android/maven2/com/android/tools/lint/lint-typedef-remover/31.12.0/lint-typedef-remover-31.12.0.pom"
+  },
+  {
+    "component": "com.android.tools.utp:android-device-provider-ddmlib-proto",
+    "version": "31.12.0",
+    "declaredLicense": [
+      "The Apache Software License, Version 2.0"
+    ],
+    "packagedInApk": false,
+    "licenseSource": "https://dl.google.com/dl/android/maven2/com/android/tools/utp/android-device-provider-ddmlib-proto/31.12.0/android-device-provider-ddmlib-proto-31.12.0.pom"
+  },
+  {
+    "component": "com.android.tools.utp:android-device-provider-gradle-proto",
+    "version": "31.12.0",
+    "declaredLicense": [
+      "The Apache Software License, Version 2.0"
+    ],
+    "packagedInApk": false,
+    "licenseSource": "https://dl.google.com/dl/android/maven2/com/android/tools/utp/android-device-provider-gradle-proto/31.12.0/android-device-provider-gradle-proto-31.12.0.pom"
+  },
+  {
+    "component": "com.android.tools.utp:android-device-provider-profile-proto",
+    "version": "31.12.0",
+    "declaredLicense": [
+      "The Apache Software License, Version 2.0"
+    ],
+    "packagedInApk": false,
+    "licenseSource": "https://dl.google.com/dl/android/maven2/com/android/tools/utp/android-device-provider-profile-proto/31.12.0/android-device-provider-profile-proto-31.12.0.pom"
+  },
+  {
+    "component": "com.android.tools.utp:android-test-plugin-host-additional-test-output-proto",
+    "version": "31.12.0",
+    "declaredLicense": [
+      "The Apache Software License, Version 2.0"
+    ],
+    "packagedInApk": false,
+    "licenseSource": "https://dl.google.com/dl/android/maven2/com/android/tools/utp/android-test-plugin-host-additional-test-output-proto/31.12.0/android-test-plugin-host-additional-test-output-proto-31.12.0.pom"
+  },
+  {
+    "component": "com.android.tools.utp:android-test-plugin-host-apk-installer-proto",
+    "version": "31.12.0",
+    "declaredLicense": [
+      "The Apache Software License, Version 2.0"
+    ],
+    "packagedInApk": false,
+    "licenseSource": "https://dl.google.com/dl/android/maven2/com/android/tools/utp/android-test-plugin-host-apk-installer-proto/31.12.0/android-test-plugin-host-apk-installer-proto-31.12.0.pom"
+  },
+  {
+    "component": "com.android.tools.utp:android-test-plugin-host-coverage-proto",
+    "version": "31.12.0",
+    "declaredLicense": [
+      "The Apache Software License, Version 2.0"
+    ],
+    "packagedInApk": false,
+    "licenseSource": "https://dl.google.com/dl/android/maven2/com/android/tools/utp/android-test-plugin-host-coverage-proto/31.12.0/android-test-plugin-host-coverage-proto-31.12.0.pom"
+  },
+  {
+    "component": "com.android.tools.utp:android-test-plugin-host-emulator-control-proto",
+    "version": "31.12.0",
+    "declaredLicense": [
+      "The Apache Software License, Version 2.0"
+    ],
+    "packagedInApk": false,
+    "licenseSource": "https://dl.google.com/dl/android/maven2/com/android/tools/utp/android-test-plugin-host-emulator-control-proto/31.12.0/android-test-plugin-host-emulator-control-proto-31.12.0.pom"
+  },
+  {
+    "component": "com.android.tools.utp:android-test-plugin-host-logcat-proto",
+    "version": "31.12.0",
+    "declaredLicense": [
+      "The Apache Software License, Version 2.0"
+    ],
+    "packagedInApk": false,
+    "licenseSource": "https://dl.google.com/dl/android/maven2/com/android/tools/utp/android-test-plugin-host-logcat-proto/31.12.0/android-test-plugin-host-logcat-proto-31.12.0.pom"
+  },
+  {
+    "component": "com.android.tools.utp:android-test-plugin-result-listener-gradle-proto",
+    "version": "31.12.0",
+    "declaredLicense": [
+      "The Apache Software License, Version 2.0"
+    ],
+    "packagedInApk": false,
+    "licenseSource": "https://dl.google.com/dl/android/maven2/com/android/tools/utp/android-test-plugin-result-listener-gradle-proto/31.12.0/android-test-plugin-result-listener-gradle-proto-31.12.0.pom"
+  },
+  {
+    "component": "com.android.tools:annotations",
+    "version": "31.12.0",
+    "declaredLicense": [
+      "The Apache Software License, Version 2.0"
+    ],
+    "packagedInApk": false,
+    "licenseSource": "https://dl.google.com/dl/android/maven2/com/android/tools/annotations/31.12.0/annotations-31.12.0.pom"
+  },
+  {
+    "component": "com.android.tools:common",
+    "version": "31.12.0",
+    "declaredLicense": [
+      "The Apache Software License, Version 2.0"
+    ],
+    "packagedInApk": false,
+    "licenseSource": "https://dl.google.com/dl/android/maven2/com/android/tools/common/31.12.0/common-31.12.0.pom"
+  },
+  {
+    "component": "com.android.tools:dvlib",
+    "version": "31.12.0",
+    "declaredLicense": [
+      "The Apache Software License, Version 2.0"
+    ],
+    "packagedInApk": false,
+    "licenseSource": "https://dl.google.com/dl/android/maven2/com/android/tools/dvlib/31.12.0/dvlib-31.12.0.pom"
+  },
+  {
+    "component": "com.android.tools:repository",
+    "version": "31.12.0",
+    "declaredLicense": [
+      "The Apache Software License, Version 2.0"
+    ],
+    "packagedInApk": false,
+    "licenseSource": "https://dl.google.com/dl/android/maven2/com/android/tools/repository/31.12.0/repository-31.12.0.pom"
+  },
+  {
+    "component": "com.android.tools:sdk-common",
+    "version": "31.12.0",
+    "declaredLicense": [
+      "The Apache Software License, Version 2.0"
+    ],
+    "packagedInApk": false,
+    "licenseSource": "https://dl.google.com/dl/android/maven2/com/android/tools/sdk-common/31.12.0/sdk-common-31.12.0.pom"
+  },
+  {
+    "component": "com.android.tools:sdklib",
+    "version": "31.12.0",
+    "declaredLicense": [
+      "The Apache Software License, Version 2.0"
+    ],
+    "packagedInApk": false,
+    "licenseSource": "https://dl.google.com/dl/android/maven2/com/android/tools/sdklib/31.12.0/sdklib-31.12.0.pom"
+  },
+  {
+    "component": "com.android:signflinger",
+    "version": "8.12.0",
+    "declaredLicense": [
+      "The Apache Software License, Version 2.0"
+    ],
+    "packagedInApk": false,
+    "licenseSource": "https://dl.google.com/dl/android/maven2/com/android/signflinger/8.12.0/signflinger-8.12.0.pom"
+  },
+  {
+    "component": "com.android:zipflinger",
+    "version": "8.12.0",
+    "declaredLicense": [
+      "The Apache Software License, Version 2.0"
+    ],
+    "packagedInApk": false,
+    "licenseSource": "https://dl.google.com/dl/android/maven2/com/android/zipflinger/8.12.0/zipflinger-8.12.0.pom"
+  },
+  {
+    "component": "com.google.android:annotations",
+    "version": "4.1.1.4",
+    "declaredLicense": [
+      "Apache 2.0"
+    ],
+    "packagedInApk": false,
+    "licenseSource": "https://repo.maven.apache.org/maven2/com/google/android/annotations/4.1.1.4/annotations-4.1.1.4.pom"
+  },
+  {
+    "component": "com.google.api.grpc:proto-google-common-protos",
+    "version": "2.48.0",
+    "declaredLicense": [
+      "Apache-2.0"
+    ],
+    "packagedInApk": false,
+    "licenseSource": "https://repo.maven.apache.org/maven2/com/google/api/grpc/proto-google-common-protos/2.48.0/proto-google-common-protos-2.48.0.pom"
+  },
+  {
+    "component": "com.google.auto.value:auto-value-annotations",
+    "version": "1.6.2",
+    "declaredLicense": [
+      "Apache 2.0"
+    ],
+    "packagedInApk": false,
+    "licenseSource": "https://repo.maven.apache.org/maven2/com/google/auto/auto-parent/6/auto-parent-6.pom"
+  },
+  {
+    "component": "com.google.code.findbugs:jsr305",
+    "version": "3.0.2",
+    "declaredLicense": [
+      "The Apache Software License, Version 2.0"
+    ],
+    "packagedInApk": false,
+    "licenseSource": "https://repo.maven.apache.org/maven2/com/google/code/findbugs/jsr305/3.0.2/jsr305-3.0.2.pom"
+  },
+  {
+    "component": "com.google.code.gson:gson",
+    "version": "2.11.0",
+    "declaredLicense": [
+      "Apache-2.0"
+    ],
+    "packagedInApk": false,
+    "licenseSource": "https://repo.maven.apache.org/maven2/com/google/code/gson/gson/2.11.0/gson-2.11.0.pom"
+  },
+  {
+    "component": "com.google.crypto.tink:tink",
+    "version": "1.7.0",
+    "declaredLicense": [
+      "Apache License, Version 2.0"
+    ],
+    "packagedInApk": false,
+    "licenseSource": "https://repo.maven.apache.org/maven2/com/google/crypto/tink/tink/1.7.0/tink-1.7.0.pom"
+  },
+  {
+    "component": "com.google.dagger:dagger",
+    "version": "2.28.3",
+    "declaredLicense": [
+      "Apache 2.0"
+    ],
+    "packagedInApk": false,
+    "licenseSource": "https://repo.maven.apache.org/maven2/com/google/dagger/dagger/2.28.3/dagger-2.28.3.pom"
+  },
+  {
+    "component": "com.google.errorprone:error_prone_annotations",
+    "version": "2.52.0",
+    "declaredLicense": [
+      "Apache 2.0"
+    ],
+    "packagedInApk": false,
+    "licenseSource": "https://repo.maven.apache.org/maven2/com/google/errorprone/error_prone_annotations/2.52.0/error_prone_annotations-2.52.0.pom"
+  },
+  {
+    "component": "com.google.flatbuffers:flatbuffers-java",
+    "version": "1.12.0",
+    "declaredLicense": [
+      "Apache License V2.0"
+    ],
+    "packagedInApk": false,
+    "licenseSource": "https://repo.maven.apache.org/maven2/com/google/flatbuffers/flatbuffers-java/1.12.0/flatbuffers-java-1.12.0.pom"
+  },
+  {
+    "component": "com.google.guava:failureaccess",
+    "version": "1.0.3",
+    "declaredLicense": [
+      "Apache License, Version 2.0"
+    ],
+    "packagedInApk": false,
+    "licenseSource": "https://repo.maven.apache.org/maven2/com/google/guava/guava-parent/33.4.0-android/guava-parent-33.4.0-android.pom"
+  },
+  {
+    "component": "com.google.guava:guava",
+    "version": "33.8.0-jre",
+    "declaredLicense": [
+      "Apache License, Version 2.0"
+    ],
+    "packagedInApk": false,
+    "licenseSource": "https://repo.maven.apache.org/maven2/com/google/guava/guava-parent/33.8.0-jre/guava-parent-33.8.0-jre.pom"
+  },
+  {
+    "component": "com.google.guava:listenablefuture",
+    "version": "9999.0-empty-to-avoid-conflict-with-guava",
+    "declaredLicense": [
+      "The Apache Software License, Version 2.0"
+    ],
+    "packagedInApk": false,
+    "licenseSource": "https://repo.maven.apache.org/maven2/com/google/guava/guava-parent/26.0-android/guava-parent-26.0-android.pom"
+  },
+  {
+    "component": "com.google.j2objc:j2objc-annotations",
+    "version": "3.1",
+    "declaredLicense": [
+      "Apache License, Version 2.0"
+    ],
+    "packagedInApk": false,
+    "licenseSource": "https://repo.maven.apache.org/maven2/com/google/j2objc/j2objc-annotations/3.1/j2objc-annotations-3.1.pom"
+  },
+  {
+    "component": "com.google.jimfs:jimfs",
+    "version": "1.1",
+    "declaredLicense": [
+      "The Apache Software License, Version 2.0"
+    ],
+    "packagedInApk": false,
+    "licenseSource": "https://repo.maven.apache.org/maven2/com/google/jimfs/jimfs-parent/1.1/jimfs-parent-1.1.pom"
+  },
+  {
+    "component": "com.google.protobuf:protobuf-java-util",
+    "version": "3.25.5",
+    "declaredLicense": [
+      "BSD-3-Clause"
+    ],
+    "packagedInApk": false,
+    "licenseSource": "https://repo.maven.apache.org/maven2/com/google/protobuf/protobuf-parent/3.25.5/protobuf-parent-3.25.5.pom"
+  },
+  {
+    "component": "com.google.protobuf:protobuf-java",
+    "version": "3.25.5",
+    "declaredLicense": [
+      "BSD-3-Clause"
+    ],
+    "packagedInApk": false,
+    "licenseSource": "https://repo.maven.apache.org/maven2/com/google/protobuf/protobuf-parent/3.25.5/protobuf-parent-3.25.5.pom"
+  },
+  {
+    "component": "com.google.testing.platform:core-proto",
+    "version": "0.0.9-alpha03",
+    "declaredLicense": [
+      "The Apache Software License, Version 2.0"
+    ],
+    "packagedInApk": false,
+    "licenseSource": "https://dl.google.com/dl/android/maven2/com/google/testing/platform/core-proto/0.0.9-alpha03/core-proto-0.0.9-alpha03.pom"
+  },
+  {
+    "component": "com.googlecode.juniversalchardet:juniversalchardet",
+    "version": "1.0.3",
+    "declaredLicense": [
+      "Mozilla Public License 1.1 (MPL 1.1)"
+    ],
+    "packagedInApk": false,
+    "licenseSource": "https://repo.maven.apache.org/maven2/com/googlecode/juniversalchardet/juniversalchardet/1.0.3/juniversalchardet-1.0.3.pom"
+  },
+  {
+    "component": "com.squareup:javapoet",
+    "version": "1.10.0",
+    "declaredLicense": [
+      "Apache 2.0"
+    ],
+    "packagedInApk": false,
+    "licenseSource": "https://repo.maven.apache.org/maven2/com/squareup/javapoet/1.10.0/javapoet-1.10.0.pom"
+  },
+  {
+    "component": "com.squareup:javawriter",
+    "version": "2.5.0",
+    "declaredLicense": [
+      "Apache 2.0"
+    ],
+    "packagedInApk": false,
+    "licenseSource": "https://repo.maven.apache.org/maven2/com/squareup/javawriter/2.5.0/javawriter-2.5.0.pom"
+  },
+  {
+    "component": "com.sun.activation:javax.activation",
+    "version": "1.2.0",
+    "declaredLicense": [
+      "CDDL/GPLv2+CE"
+    ],
+    "packagedInApk": false,
+    "licenseSource": "https://repo.maven.apache.org/maven2/com/sun/activation/all/1.2.0/all-1.2.0.pom"
+  },
+  {
+    "component": "com.sun.istack:istack-commons-runtime",
+    "version": "3.0.8",
+    "declaredLicense": [
+      "Eclipse Distribution License - v 1.0"
+    ],
+    "packagedInApk": false,
+    "licenseSource": "https://repo.maven.apache.org/maven2/com/sun/istack/istack-commons/3.0.8/istack-commons-3.0.8.pom"
+  },
+  {
+    "component": "com.sun.xml.fastinfoset:FastInfoset",
+    "version": "1.2.16",
+    "declaredLicense": [
+      "Apache License, Version 2.0",
+      "Eclipse Distribution License - v 1.0"
+    ],
+    "packagedInApk": false,
+    "licenseSource": "https://repo.maven.apache.org/maven2/com/sun/xml/fastinfoset/fastinfoset-project/1.2.16/fastinfoset-project-1.2.16.pom"
+  },
+  {
+    "component": "commons-codec:commons-codec",
+    "version": "1.19.0",
+    "declaredLicense": [
+      "Apache-2.0"
+    ],
+    "packagedInApk": false,
+    "licenseSource": "https://repo.maven.apache.org/maven2/org/apache/apache/35/apache-35.pom"
+  },
+  {
+    "component": "commons-io:commons-io",
+    "version": "2.20.0",
+    "declaredLicense": [
+      "Apache-2.0"
+    ],
+    "packagedInApk": false,
+    "licenseSource": "https://repo.maven.apache.org/maven2/org/apache/apache/35/apache-35.pom"
+  },
+  {
+    "component": "commons-logging:commons-logging",
+    "version": "1.2",
+    "declaredLicense": [
+      "The Apache Software License, Version 2.0"
+    ],
+    "packagedInApk": false,
+    "licenseSource": "https://repo.maven.apache.org/maven2/org/apache/apache/13/apache-13.pom"
+  },
+  {
+    "component": "io.grpc:grpc-api",
+    "version": "1.69.1",
+    "declaredLicense": [
+      "Apache 2.0"
+    ],
+    "packagedInApk": false,
+    "licenseSource": "https://repo.maven.apache.org/maven2/io/grpc/grpc-api/1.69.1/grpc-api-1.69.1.pom"
+  },
+  {
+    "component": "io.grpc:grpc-context",
+    "version": "1.69.1",
+    "declaredLicense": [
+      "Apache 2.0"
+    ],
+    "packagedInApk": false,
+    "licenseSource": "https://repo.maven.apache.org/maven2/io/grpc/grpc-context/1.69.1/grpc-context-1.69.1.pom"
+  },
+  {
+    "component": "io.grpc:grpc-core",
+    "version": "1.69.1",
+    "declaredLicense": [
+      "Apache 2.0"
+    ],
+    "packagedInApk": false,
+    "licenseSource": "https://repo.maven.apache.org/maven2/io/grpc/grpc-core/1.69.1/grpc-core-1.69.1.pom"
+  },
+  {
+    "component": "io.grpc:grpc-inprocess",
+    "version": "1.69.1",
+    "declaredLicense": [
+      "Apache 2.0"
+    ],
+    "packagedInApk": false,
+    "licenseSource": "https://repo.maven.apache.org/maven2/io/grpc/grpc-inprocess/1.69.1/grpc-inprocess-1.69.1.pom"
+  },
+  {
+    "component": "io.grpc:grpc-netty",
+    "version": "1.69.1",
+    "declaredLicense": [
+      "Apache 2.0"
+    ],
+    "packagedInApk": false,
+    "licenseSource": "https://repo.maven.apache.org/maven2/io/grpc/grpc-netty/1.69.1/grpc-netty-1.69.1.pom"
+  },
+  {
+    "component": "io.grpc:grpc-protobuf-lite",
+    "version": "1.69.1",
+    "declaredLicense": [
+      "Apache 2.0"
+    ],
+    "packagedInApk": false,
+    "licenseSource": "https://repo.maven.apache.org/maven2/io/grpc/grpc-protobuf-lite/1.69.1/grpc-protobuf-lite-1.69.1.pom"
+  },
+  {
+    "component": "io.grpc:grpc-protobuf",
+    "version": "1.69.1",
+    "declaredLicense": [
+      "Apache 2.0"
+    ],
+    "packagedInApk": false,
+    "licenseSource": "https://repo.maven.apache.org/maven2/io/grpc/grpc-protobuf/1.69.1/grpc-protobuf-1.69.1.pom"
+  },
+  {
+    "component": "io.grpc:grpc-stub",
+    "version": "1.69.1",
+    "declaredLicense": [
+      "Apache 2.0"
+    ],
+    "packagedInApk": false,
+    "licenseSource": "https://repo.maven.apache.org/maven2/io/grpc/grpc-stub/1.69.1/grpc-stub-1.69.1.pom"
+  },
+  {
+    "component": "io.grpc:grpc-util",
+    "version": "1.69.1",
+    "declaredLicense": [
+      "Apache 2.0"
+    ],
+    "packagedInApk": false,
+    "licenseSource": "https://repo.maven.apache.org/maven2/io/grpc/grpc-util/1.69.1/grpc-util-1.69.1.pom"
+  },
+  {
+    "component": "io.netty:netty-buffer",
+    "version": "4.1.141.Final",
+    "declaredLicense": [
+      "Apache License, Version 2.0"
+    ],
+    "packagedInApk": false,
+    "licenseSource": "https://repo.maven.apache.org/maven2/io/netty/netty-parent/4.1.141.Final/netty-parent-4.1.141.Final.pom"
+  },
+  {
+    "component": "io.netty:netty-codec-http2",
+    "version": "4.1.141.Final",
+    "declaredLicense": [
+      "Apache License, Version 2.0"
+    ],
+    "packagedInApk": false,
+    "licenseSource": "https://repo.maven.apache.org/maven2/io/netty/netty-parent/4.1.141.Final/netty-parent-4.1.141.Final.pom"
+  },
+  {
+    "component": "io.netty:netty-codec-http",
+    "version": "4.1.141.Final",
+    "declaredLicense": [
+      "Apache License, Version 2.0"
+    ],
+    "packagedInApk": false,
+    "licenseSource": "https://repo.maven.apache.org/maven2/io/netty/netty-parent/4.1.141.Final/netty-parent-4.1.141.Final.pom"
+  },
+  {
+    "component": "io.netty:netty-codec-socks",
+    "version": "4.1.141.Final",
+    "declaredLicense": [
+      "Apache License, Version 2.0"
+    ],
+    "packagedInApk": false,
+    "licenseSource": "https://repo.maven.apache.org/maven2/io/netty/netty-parent/4.1.141.Final/netty-parent-4.1.141.Final.pom"
+  },
+  {
+    "component": "io.netty:netty-codec",
+    "version": "4.1.141.Final",
+    "declaredLicense": [
+      "Apache License, Version 2.0"
+    ],
+    "packagedInApk": false,
+    "licenseSource": "https://repo.maven.apache.org/maven2/io/netty/netty-parent/4.1.141.Final/netty-parent-4.1.141.Final.pom"
+  },
+  {
+    "component": "io.netty:netty-common",
+    "version": "4.1.141.Final",
+    "declaredLicense": [
+      "Apache License, Version 2.0"
+    ],
+    "packagedInApk": false,
+    "licenseSource": "https://repo.maven.apache.org/maven2/io/netty/netty-parent/4.1.141.Final/netty-parent-4.1.141.Final.pom"
+  },
+  {
+    "component": "io.netty:netty-handler-proxy",
+    "version": "4.1.141.Final",
+    "declaredLicense": [
+      "Apache License, Version 2.0"
+    ],
+    "packagedInApk": false,
+    "licenseSource": "https://repo.maven.apache.org/maven2/io/netty/netty-parent/4.1.141.Final/netty-parent-4.1.141.Final.pom"
+  },
+  {
+    "component": "io.netty:netty-handler",
+    "version": "4.1.141.Final",
+    "declaredLicense": [
+      "Apache License, Version 2.0"
+    ],
+    "packagedInApk": false,
+    "licenseSource": "https://repo.maven.apache.org/maven2/io/netty/netty-parent/4.1.141.Final/netty-parent-4.1.141.Final.pom"
+  },
+  {
+    "component": "io.netty:netty-resolver",
+    "version": "4.1.141.Final",
+    "declaredLicense": [
+      "Apache License, Version 2.0"
+    ],
+    "packagedInApk": false,
+    "licenseSource": "https://repo.maven.apache.org/maven2/io/netty/netty-parent/4.1.141.Final/netty-parent-4.1.141.Final.pom"
+  },
+  {
+    "component": "io.netty:netty-transport-native-unix-common",
+    "version": "4.1.141.Final",
+    "declaredLicense": [
+      "Apache License, Version 2.0"
+    ],
+    "packagedInApk": false,
+    "licenseSource": "https://repo.maven.apache.org/maven2/io/netty/netty-parent/4.1.141.Final/netty-parent-4.1.141.Final.pom"
+  },
+  {
+    "component": "io.netty:netty-transport",
+    "version": "4.1.141.Final",
+    "declaredLicense": [
+      "Apache License, Version 2.0"
+    ],
+    "packagedInApk": false,
+    "licenseSource": "https://repo.maven.apache.org/maven2/io/netty/netty-parent/4.1.141.Final/netty-parent-4.1.141.Final.pom"
+  },
+  {
+    "component": "io.perfmark:perfmark-api",
+    "version": "0.27.0",
+    "declaredLicense": [
+      "Apache 2.0"
+    ],
+    "packagedInApk": false,
+    "licenseSource": "https://repo.maven.apache.org/maven2/io/perfmark/perfmark-api/0.27.0/perfmark-api-0.27.0.pom"
+  },
+  {
+    "component": "jakarta.activation:jakarta.activation-api",
+    "version": "1.2.1",
+    "declaredLicense": [
+      "EDL 1.0"
+    ],
+    "packagedInApk": false,
+    "licenseSource": "https://repo.maven.apache.org/maven2/com/sun/activation/all/1.2.1/all-1.2.1.pom"
+  },
+  {
+    "component": "jakarta.xml.bind:jakarta.xml.bind-api",
+    "version": "2.3.2",
+    "declaredLicense": [
+      "Eclipse Distribution License - v 1.0"
+    ],
+    "packagedInApk": false,
+    "licenseSource": "https://repo.maven.apache.org/maven2/jakarta/xml/bind/jakarta.xml.bind-api-parent/2.3.2/jakarta.xml.bind-api-parent-2.3.2.pom"
+  },
+  {
+    "component": "javax.annotation:javax.annotation-api",
+    "version": "1.3.2",
+    "declaredLicense": [
+      "CDDL + GPLv2 with classpath exception"
+    ],
+    "packagedInApk": false,
+    "licenseSource": "https://repo.maven.apache.org/maven2/javax/annotation/javax.annotation-api/1.3.2/javax.annotation-api-1.3.2.pom"
+  },
+  {
+    "component": "javax.inject:javax.inject",
+    "version": "1",
+    "declaredLicense": [
+      "The Apache Software License, Version 2.0"
+    ],
+    "packagedInApk": false,
+    "licenseSource": "https://repo.maven.apache.org/maven2/javax/inject/javax.inject/1/javax.inject-1.pom"
+  },
+  {
+    "component": "junit:junit",
+    "version": "4.13.2",
+    "declaredLicense": [
+      "Eclipse Public License 1.0"
+    ],
+    "packagedInApk": false,
+    "licenseSource": "https://repo.maven.apache.org/maven2/junit/junit/4.13.2/junit-4.13.2.pom"
+  },
+  {
+    "component": "net.java.dev.jna:jna-platform",
+    "version": "5.6.0",
+    "declaredLicense": [
+      "LGPL, version 2.1",
+      "Apache License v2.0"
+    ],
+    "packagedInApk": false,
+    "licenseSource": "https://repo.maven.apache.org/maven2/net/java/dev/jna/jna-platform/5.6.0/jna-platform-5.6.0.pom"
+  },
+  {
+    "component": "net.java.dev.jna:jna",
+    "version": "5.6.0",
+    "declaredLicense": [
+      "LGPL, version 2.1",
+      "Apache License v2.0"
+    ],
+    "packagedInApk": false,
+    "licenseSource": "https://repo.maven.apache.org/maven2/net/java/dev/jna/jna/5.6.0/jna-5.6.0.pom"
+  },
+  {
+    "component": "net.sf.jopt-simple:jopt-simple",
+    "version": "4.9",
+    "declaredLicense": [
+      "The MIT License"
+    ],
+    "packagedInApk": false,
+    "licenseSource": "https://repo.maven.apache.org/maven2/net/sf/jopt-simple/jopt-simple/4.9/jopt-simple-4.9.pom"
+  },
+  {
+    "component": "net.sf.kxml:kxml2",
+    "version": "2.3.0",
+    "declaredLicense": [
+      "BSD style",
+      "Public Domain"
+    ],
+    "packagedInApk": false,
+    "licenseSource": "https://repo.maven.apache.org/maven2/net/sf/kxml/kxml2/2.3.0/kxml2-2.3.0.pom"
+  },
+  {
+    "component": "org.apache.commons:commons-compress",
+    "version": "1.28.0",
+    "declaredLicense": [
+      "Apache-2.0"
+    ],
+    "packagedInApk": false,
+    "licenseSource": "https://repo.maven.apache.org/maven2/org/apache/apache/35/apache-35.pom"
+  },
+  {
+    "component": "org.apache.commons:commons-lang3",
+    "version": "3.18.0",
+    "declaredLicense": [
+      "Apache-2.0"
+    ],
+    "packagedInApk": false,
+    "licenseSource": "https://repo.maven.apache.org/maven2/org/apache/apache/35/apache-35.pom"
+  },
+  {
+    "component": "org.apache.httpcomponents:httpclient",
+    "version": "4.5.14",
+    "declaredLicense": [
+      "Apache License, Version 2.0"
+    ],
+    "packagedInApk": false,
+    "licenseSource": "https://repo.maven.apache.org/maven2/org/apache/httpcomponents/httpcomponents-client/4.5.14/httpcomponents-client-4.5.14.pom"
+  },
+  {
+    "component": "org.apache.httpcomponents:httpcore",
+    "version": "4.4.16",
+    "declaredLicense": [
+      "Apache License, Version 2.0"
+    ],
+    "packagedInApk": false,
+    "licenseSource": "https://repo.maven.apache.org/maven2/org/apache/httpcomponents/httpcomponents-core/4.4.16/httpcomponents-core-4.4.16.pom"
+  },
+  {
+    "component": "org.apache.httpcomponents:httpmime",
+    "version": "4.5.6",
+    "declaredLicense": [
+      "Apache License, Version 2.0"
+    ],
+    "packagedInApk": false,
+    "licenseSource": "https://repo.maven.apache.org/maven2/org/apache/httpcomponents/httpcomponents-client/4.5.6/httpcomponents-client-4.5.6.pom"
+  },
+  {
+    "component": "org.bitbucket.b_c:jose4j",
+    "version": "0.9.7",
+    "declaredLicense": [
+      "The Apache Software License, Version 2.0"
+    ],
+    "packagedInApk": false,
+    "licenseSource": "https://repo.maven.apache.org/maven2/org/bitbucket/b_c/jose4j/0.9.7/jose4j-0.9.7.pom"
+  },
+  {
+    "component": "org.bouncycastle:bcpkix-jdk18on",
+    "version": "1.87",
+    "declaredLicense": [
+      "Bouncy Castle Licence"
+    ],
+    "packagedInApk": false,
+    "licenseSource": "https://repo.maven.apache.org/maven2/org/bouncycastle/bcpkix-jdk18on/1.87/bcpkix-jdk18on-1.87.pom"
+  },
+  {
+    "component": "org.bouncycastle:bcprov-jdk18on",
+    "version": "1.87",
+    "declaredLicense": [
+      "Bouncy Castle Licence"
+    ],
+    "packagedInApk": false,
+    "licenseSource": "https://repo.maven.apache.org/maven2/org/bouncycastle/bcprov-jdk18on/1.87/bcprov-jdk18on-1.87.pom"
+  },
+  {
+    "component": "org.bouncycastle:bcutil-jdk18on",
+    "version": "1.87",
+    "declaredLicense": [
+      "Bouncy Castle Licence"
+    ],
+    "packagedInApk": false,
+    "licenseSource": "https://repo.maven.apache.org/maven2/org/bouncycastle/bcutil-jdk18on/1.87/bcutil-jdk18on-1.87.pom"
+  },
+  {
+    "component": "org.checkerframework:checker-qual",
+    "version": "2.5.8",
+    "declaredLicense": [
+      "The MIT License"
+    ],
+    "packagedInApk": false,
+    "licenseSource": "https://repo.maven.apache.org/maven2/org/checkerframework/checker-qual/2.5.8/checker-qual-2.5.8.pom"
+  },
+  {
+    "component": "org.codehaus.mojo:animal-sniffer-annotations",
+    "version": "1.24",
+    "declaredLicense": [
+      "MIT license"
+    ],
+    "packagedInApk": false,
+    "licenseSource": "https://repo.maven.apache.org/maven2/org/codehaus/mojo/animal-sniffer-parent/1.24/animal-sniffer-parent-1.24.pom"
+  },
+  {
+    "component": "org.glassfish.jaxb:jaxb-runtime",
+    "version": "2.3.2",
+    "declaredLicense": [
+      "Eclipse Distribution License - v 1.0"
+    ],
+    "packagedInApk": false,
+    "licenseSource": "https://repo.maven.apache.org/maven2/com/sun/xml/bind/mvn/jaxb-parent/2.3.2/jaxb-parent-2.3.2.pom"
+  },
+  {
+    "component": "org.glassfish.jaxb:txw2",
+    "version": "2.3.2",
+    "declaredLicense": [
+      "Eclipse Distribution License - v 1.0"
+    ],
+    "packagedInApk": false,
+    "licenseSource": "https://repo.maven.apache.org/maven2/com/sun/xml/bind/mvn/jaxb-parent/2.3.2/jaxb-parent-2.3.2.pom"
+  },
+  {
+    "component": "org.hamcrest:hamcrest-core",
+    "version": "1.3",
+    "declaredLicense": [
+      "New BSD License"
+    ],
+    "packagedInApk": false,
+    "licenseSource": "https://repo.maven.apache.org/maven2/org/hamcrest/hamcrest-parent/1.3/hamcrest-parent-1.3.pom"
+  },
+  {
+    "component": "org.jdom:jdom2",
+    "version": "2.0.6.1",
+    "declaredLicense": [
+      "Similar to Apache License but with the acknowledgment clause removed"
+    ],
+    "packagedInApk": false,
+    "licenseSource": "https://repo.maven.apache.org/maven2/org/jdom/jdom2/2.0.6.1/jdom2-2.0.6.1.pom"
+  },
+  {
+    "component": "org.jetbrains.kotlin:kotlin-reflect",
+    "version": "2.1.20",
+    "declaredLicense": [
+      "The Apache License, Version 2.0"
+    ],
+    "packagedInApk": false,
+    "licenseSource": "https://repo.maven.apache.org/maven2/org/jetbrains/kotlin/kotlin-reflect/2.1.20/kotlin-reflect-2.1.20.pom"
+  },
+  {
+    "component": "org.jetbrains.kotlin:kotlin-stdlib-jdk7",
+    "version": "2.1.20",
+    "declaredLicense": [
+      "The Apache License, Version 2.0"
+    ],
+    "packagedInApk": false,
+    "licenseSource": "https://repo.maven.apache.org/maven2/org/jetbrains/kotlin/kotlin-stdlib-jdk7/2.1.20/kotlin-stdlib-jdk7-2.1.20.pom"
+  },
+  {
+    "component": "org.jetbrains.kotlin:kotlin-stdlib-jdk8",
+    "version": "2.1.20",
+    "declaredLicense": [
+      "The Apache License, Version 2.0"
+    ],
+    "packagedInApk": false,
+    "licenseSource": "https://repo.maven.apache.org/maven2/org/jetbrains/kotlin/kotlin-stdlib-jdk8/2.1.20/kotlin-stdlib-jdk8-2.1.20.pom"
+  },
+  {
+    "component": "org.jetbrains.kotlin:kotlin-stdlib",
+    "version": "2.1.20",
+    "declaredLicense": [
+      "The Apache License, Version 2.0"
+    ],
+    "packagedInApk": false,
+    "licenseSource": "https://repo.maven.apache.org/maven2/org/jetbrains/kotlin/kotlin-stdlib/2.1.20/kotlin-stdlib-2.1.20.pom"
+  },
+  {
+    "component": "org.jetbrains.kotlinx:kotlinx-coroutines-bom",
+    "version": "1.9.0",
+    "declaredLicense": [
+      "The Apache Software License, Version 2.0"
+    ],
+    "packagedInApk": false,
+    "licenseSource": "https://repo.maven.apache.org/maven2/org/jetbrains/kotlinx/kotlinx-coroutines-bom/1.9.0/kotlinx-coroutines-bom-1.9.0.pom"
+  },
+  {
+    "component": "org.jetbrains.kotlinx:kotlinx-coroutines-core-jvm",
+    "version": "1.9.0",
+    "declaredLicense": [
+      "The Apache Software License, Version 2.0"
+    ],
+    "packagedInApk": false,
+    "licenseSource": "https://repo.maven.apache.org/maven2/org/jetbrains/kotlinx/kotlinx-coroutines-core-jvm/1.9.0/kotlinx-coroutines-core-jvm-1.9.0.pom"
+  },
+  {
+    "component": "org.jetbrains.kotlinx:kotlinx-coroutines-core",
+    "version": "1.9.0",
+    "declaredLicense": [
+      "The Apache Software License, Version 2.0"
+    ],
+    "packagedInApk": false,
+    "licenseSource": "https://repo.maven.apache.org/maven2/org/jetbrains/kotlinx/kotlinx-coroutines-core/1.9.0/kotlinx-coroutines-core-1.9.0.pom"
+  },
+  {
+    "component": "org.jetbrains:annotations",
+    "version": "23.0.0",
+    "declaredLicense": [
+      "The Apache Software License, Version 2.0"
+    ],
+    "packagedInApk": false,
+    "licenseSource": "https://repo.maven.apache.org/maven2/org/jetbrains/annotations/23.0.0/annotations-23.0.0.pom"
+  },
+  {
+    "component": "org.jspecify:jspecify",
+    "version": "1.0.1",
+    "declaredLicense": [
+      "The Apache License, Version 2.0"
+    ],
+    "packagedInApk": false,
+    "licenseSource": "https://repo.maven.apache.org/maven2/org/jspecify/jspecify/1.0.1/jspecify-1.0.1.pom"
+  },
+  {
+    "component": "org.jvnet.staxex:stax-ex",
+    "version": "1.8.1",
+    "declaredLicense": [
+      "Eclipse Distribution License - v 1.0"
+    ],
+    "packagedInApk": false,
+    "licenseSource": "https://repo.maven.apache.org/maven2/org/jvnet/staxex/stax-ex/1.8.1/stax-ex-1.8.1.pom"
+  },
+  {
+    "component": "org.ow2.asm:asm-analysis",
+    "version": "9.7.1",
+    "declaredLicense": [
+      "BSD-3-Clause"
+    ],
+    "packagedInApk": false,
+    "licenseSource": "https://repo.maven.apache.org/maven2/org/ow2/asm/asm-analysis/9.7.1/asm-analysis-9.7.1.pom"
+  },
+  {
+    "component": "org.ow2.asm:asm-commons",
+    "version": "9.7.1",
+    "declaredLicense": [
+      "BSD-3-Clause"
+    ],
+    "packagedInApk": false,
+    "licenseSource": "https://repo.maven.apache.org/maven2/org/ow2/asm/asm-commons/9.7.1/asm-commons-9.7.1.pom"
+  },
+  {
+    "component": "org.ow2.asm:asm-tree",
+    "version": "9.7.1",
+    "declaredLicense": [
+      "BSD-3-Clause"
+    ],
+    "packagedInApk": false,
+    "licenseSource": "https://repo.maven.apache.org/maven2/org/ow2/asm/asm-tree/9.7.1/asm-tree-9.7.1.pom"
+  },
+  {
+    "component": "org.ow2.asm:asm-util",
+    "version": "9.7.1",
+    "declaredLicense": [
+      "BSD-3-Clause"
+    ],
+    "packagedInApk": false,
+    "licenseSource": "https://repo.maven.apache.org/maven2/org/ow2/asm/asm-util/9.7.1/asm-util-9.7.1.pom"
+  },
+  {
+    "component": "org.ow2.asm:asm",
+    "version": "9.7.1",
+    "declaredLicense": [
+      "BSD-3-Clause"
+    ],
+    "packagedInApk": false,
+    "licenseSource": "https://repo.maven.apache.org/maven2/org/ow2/asm/asm/9.7.1/asm-9.7.1.pom"
+  },
+  {
+    "component": "org.slf4j:slf4j-api",
+    "version": "1.7.30",
+    "declaredLicense": [
+      "MIT License"
+    ],
+    "packagedInApk": false,
+    "licenseSource": "https://repo.maven.apache.org/maven2/org/slf4j/slf4j-parent/1.7.30/slf4j-parent-1.7.30.pom"
+  },
+  {
+    "component": "org.tensorflow:tensorflow-lite-metadata",
+    "version": "0.2.0",
+    "declaredLicense": [
+      "The Apache Software License, Version 2.0"
+    ],
+    "packagedInApk": false,
+    "licenseSource": "https://repo.maven.apache.org/maven2/org/tensorflow/tensorflow-lite-metadata/0.2.0/tensorflow-lite-metadata-0.2.0.pom"
+  }
+]

@@ -1,0 +1,19 @@
+// AGP's build-process classpath, independent of the application runtime.
+buildscript {
+    configurations.classpath.resolutionStrategy.eachDependency { details ->
+        def id = details.requested
+        def versions = [
+            'com.google.guava:guava': '33.8.0-jre',
+            'org.apache.commons:commons-compress': '1.28.0',
+            'org.bitbucket.b_c:jose4j': '0.9.7',
+            'org.jdom:jdom2': '2.0.6.1'
+        ]
+        def version = versions[id.group + ':' + id.name]
+        if (id.group == 'io.netty' && id.version?.startsWith('4.1.')) version = '4.1.141.Final'
+        if (id.group == 'org.bouncycastle' && id.name.endsWith('-jdk18on')) version = '1.87'
+        if (version != null) details.useVersion(version)
+    }
+}
+plugins {
+    id 'com.android.application' version '8.12.0' apply false
+}

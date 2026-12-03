@@ -1,0 +1,21 @@
+plugins { id 'com.android.application' }
+
+android {
+    namespace 'io.github.haetae8554.mobileeditor'
+    compileSdk 36
+    defaultConfig {
+        applicationId 'io.github.haetae8554.mobileeditor'
+        minSdk 26
+        targetSdk 36
+        versionCode 1
+        versionName '0.1.0'
+        testInstrumentationRunner 'android.test.InstrumentationTestRunner'
+    }
+    compileOptions {
+        sourceCompatibility JavaVersion.VERSION_1_8
+        targetCompatibility JavaVersion.VERSION_1_8
+    }
+    lint { abortOnError true; checkReleaseBuilds true }
+    packaging { resources.excludes += ['META-INF/INDEX.LIST'] }
+}
+dependencies { testImplementation 'junit:junit:4.13.2' }
