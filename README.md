@@ -4,6 +4,8 @@
 
 [APK와 체크섬 다운로드](https://github.com/haetae8554/hwp-docx-mobile-editor/releases/tag/v0.1.0)
 
+<img src="docs/screenshots/home.png" alt="문서 열기 화면" width="230"> <img src="docs/screenshots/reader.png" alt="예제 DOCX 읽기 화면" width="230">
+
 ## 사용 방법
 
 1. **파일 선택**에서 문서를 고릅니다. **예제 문서로 사용해 보기**로 기능을 먼저 시험할 수 있습니다.

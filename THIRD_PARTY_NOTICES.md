@@ -25,4 +25,4 @@ DOCX 구현은 ECMA-376의 문서 표현을, HWP 컨테이너 처리는 Microsof
 
 앱 빌드 플러그인의 클래스패스 및 릴리스 단위 테스트 클래스패스에서 확인한 Maven 구성 요소는 132개입니다. 각 버전과 본인 또는 부모 POM에 선언된 라이선스, 공식 출처를 기록했습니다. Gradle 배포판, JDK, SDK 자체의 구성은 각 배포판의 고지를 따릅니다. [개발 의존성 전체 목록](licenses/build-classpath.json) · [Gradle LICENSE](licenses/Gradle-LICENSE.txt) · [Gradle NOTICE](licenses/Gradle-NOTICE.txt) · [Android SDK 약관](https://developer.android.com/studio/terms)
 
-호환성 검증에 사용한 외부 HWP·HWPX 샘플은 로컬에서만 사용했습니다. 앱과 소스에는 이 프로젝트가 작성한 안내 문서와 테스트 데이터가 포함됩니다.
+호환성 검증에 사용한 외부 HWP·HWPX 샘플은 로컬에서만 사용했습니다. 별도 검증에 사용한 hwplib 1.1.11(Apache-2.0), python-docx(MIT), lxml(BSD 계열)도 앱이나 저장소에 배포하지 않습니다. 앱과 소스에는 이 프로젝트가 작성한 안내 문서와 테스트 데이터가 포함됩니다. [hwplib](https://github.com/neolord0/hwplib) · [python-docx](https://github.com/python-openxml/python-docx/blob/master/LICENSE) · [lxml](https://lxml.de/intro.html#license)
