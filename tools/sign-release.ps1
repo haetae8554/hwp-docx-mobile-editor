@@ -33,8 +33,12 @@ try {
         & (Join-Path $env:JAVA_HOME 'bin\keytool.exe') -genkeypair -alias mobile-editor -keyalg RSA -keysize 3072 -sigalg SHA256withRSA -validity 12000 -storetype PKCS12 -keystore $store -storepass:env MOBILE_EDITOR_SIGN_PASS -dname 'CN=HWP and DOCX Mobile Editor'
         Assert-Tool 'keytool'
     }
-    $apk = Join-Path $dist 'hwp-docx-mobile-editor-0.1.0.apk'
-    $aab = Join-Path $dist 'hwp-docx-mobile-editor-0.1.0.aab'
+    $metadataPath = Join-Path (Split-Path $pkg) 'output-metadata.json'
+    $metadata = Get-Content -LiteralPath $metadataPath -Raw | ConvertFrom-Json
+    $version = $metadata.elements[0].versionName
+    if ($version -notmatch '^\d+\.\d+\.\d+$') { throw 'Unexpected release version in APK metadata.' }
+    $apk = Join-Path $dist "hwp-docx-mobile-editor-$version.apk"
+    $aab = Join-Path $dist "hwp-docx-mobile-editor-$version.aab"
     & (Join-Path $BuildTools 'zipalign.exe') -c -p 4 $pkg
     Assert-Tool 'zipalign'
     & (Join-Path $BuildTools 'apksigner.bat') sign --ks $store --ks-key-alias mobile-editor --ks-pass env:MOBILE_EDITOR_SIGN_PASS --v4-signing-enabled false --out $apk $pkg

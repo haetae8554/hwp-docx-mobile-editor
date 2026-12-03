@@ -1,0 +1,12 @@
+<resources>
+    <color name="canvas">#F1F4FA</color>
+    <color name="page">#FFFFFF</color>
+    <color name="ink">#152341</color>
+    <color name="muted_ink">#4C5B74</color>
+    <color name="accent">#244DD1</color>
+    <color name="accent_surface">#E3EAFF</color>
+    <color name="icon_detail">#C0D4FF</color>
+    <color name="accent_ripple">#1F244DD1</color>
+    <color name="light_ripple">#1FFFFFFF</color>
+    <color name="selection">#40244DD1</color>
+</resources>

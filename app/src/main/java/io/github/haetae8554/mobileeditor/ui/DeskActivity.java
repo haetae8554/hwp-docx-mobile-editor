@@ -16,7 +16,6 @@ import io.github.haetae8554.mobileeditor.storage.DocumentStorage.Opened;
 import java.io.*;
 import java.nio.charset.StandardCharsets;
 import java.util.*;
-import static io.github.haetae8554.mobileeditor.ui.DeskStyle.*;
 
 public final class DeskActivity extends Activity {
     private static final int OPEN=10,SAVE=11;
@@ -46,7 +45,7 @@ public final class DeskActivity extends Activity {
     private void remember() { if(list!=null)session.position=list.getFirstVisiblePosition(); }
     private void render() {
         list=null; edit=null; adapter=null;
-        root=style.column(); root.setBackgroundColor(PAPER); root.setSaveFromParentEnabled(false);
+        root=style.column(); root.setBackgroundColor(style.canvas); root.setSaveFromParentEnabled(false);
         // Opt in to edge-to-edge on every supported release and consume system/keyboard insets once.
         if(Build.VERSION.SDK_INT>=30)getWindow().setDecorFitsSystemWindows(false);
         else getWindow().getDecorView().setSystemUiVisibility(getWindow().getDecorView().getSystemUiVisibility()
@@ -81,10 +80,10 @@ public final class DeskActivity extends Activity {
         style.weighted(top,new Space(this)); top.addView(style.button("앱 정보",false,this::about));
         style.gap(page,38);
         TextView title=style.heading("HWP & DOCX\nMobile Editor",40); title.setLetterSpacing(-0.035f);
-        page.addView(title); style.gap(page,12); page.addView(style.text("한글과 워드 문서를 열고, 필요한 문단을 고치세요.",17,MUTED));
+        page.addView(title); style.gap(page,12); page.addView(style.text("한글과 워드 문서를 열고, 필요한 문단을 고치세요.",17,style.mutedInk));
         style.gap(page,32);
-        LinearLayout card=style.column(); style.pad(card,20,23); card.setBackground(style.surface(WHITE,20)); page.addView(card);
-        card.addView(style.heading("문서 열기",23)); style.gap(card,6); card.addView(style.text("HWP 5  ·  HWPX  ·  DOCX",15,MUTED));
+        LinearLayout card=style.column(); style.pad(card,20,23); card.setBackground(style.surface(style.page,20)); page.addView(card);
+        card.addView(style.heading("문서 열기",23)); style.gap(card,6); card.addView(style.text("HWP 5  ·  HWPX  ·  DOCX",15,style.mutedInk));
         style.gap(card,20); card.addView(style.button("파일 선택",true,this::pickOpen),-1,-2);
         style.gap(page,14); page.addView(style.button("예제 문서로 사용해 보기",false,()->{
             DocumentStorage s=storage; session.run("예제를 여는 중",s::sample,"");
@@ -96,14 +95,14 @@ public final class DeskActivity extends Activity {
         style.weighted(top,file); style.gap(top,8);
         Button menu=style.button("도구",false,()->{}); menu.setOnClickListener(v->menu(v)); top.addView(menu);
         LinearLayout details=style.row(); style.pad(details,18,4); root.addView(details);
-        status=style.text("",14,MUTED); style.weighted(details,status);
+        status=style.text("",14,style.mutedInk); style.weighted(details,status);
         if(session.searching) {
             LinearLayout search=style.row(); style.pad(search,16,4); root.addView(search);
             EditText q=new EditText(this); q.setSingleLine(); q.setHint("본문에서 찾기"); q.setText(session.query);
             style.weighted(search,q); search.addView(style.button("닫기",false,()->{session.searching=false; session.query=""; render();}));
             watch(q,()->{session.query=q.getText().toString(); if(adapter!=null)adapter.refresh();});
         }
-        list=new ListView(this); list.setDivider(null); list.setCacheColorHint(PAPER); list.setBackgroundColor(PAPER);
+        list=new ListView(this); list.setDivider(null); list.setCacheColorHint(style.canvas); list.setBackgroundColor(style.canvas);
         style.pad(list,16,6); list.setClipToPadding(false); root.addView(list,new LinearLayout.LayoutParams(-1,0,1));
         adapter=new BlockAdapter(); list.setAdapter(adapter); adapter.refresh(); list.setSelection(session.position);
         list.setOnItemClickListener((p,v,pos,id)->beginEdit(adapter.index(pos)));
@@ -126,11 +125,11 @@ public final class DeskActivity extends Activity {
         @Override public Object getItem(int pos){return session.opened.document.text(index(pos));}
         @Override public long getItemId(int pos){return index(pos);}
         @Override public View getView(int pos,View recycled,ViewGroup parent) {
-            TextView t=recycled instanceof TextView?(TextView)recycled:style.text("",session.font,INK);
-            style.pad(t,16,14); t.setBackgroundColor(WHITE); t.setMinHeight(style.dp(48));
+            TextView t=recycled instanceof TextView?(TextView)recycled:style.text("",session.font,style.ink);
+            style.pad(t,16,14); t.setBackgroundColor(style.page); t.setMinHeight(style.dp(48));
             t.setTextSize(session.font); t.setLineSpacing(style.dp(3),1.12f);
             String value=(String)getItem(pos); t.setText(value.isEmpty()?"빈 문단":value);
-            t.setTextColor(value.isEmpty()?MUTED:INK); return t;
+            t.setTextColor(value.isEmpty()?style.mutedInk:style.ink); return t;
         }
     }
     private void menu(View anchor) {
@@ -159,14 +158,14 @@ public final class DeskActivity extends Activity {
         LinearLayout top=style.row(); style.pad(top,16,10); root.addView(top);
         top.addView(style.button("취소",false,this::cancelEdit)); style.gap(top,10);
         style.weighted(top,style.heading("문단 편집",20)); top.addView(style.button("적용",true,this::applyEdit));
-        TextView label=style.text(session.opened.name+"  ·  "+(session.editing+1)+" / "+session.opened.document.size(),14,MUTED);
+        TextView label=style.text(session.opened.name+"  ·  "+(session.editing+1)+" / "+session.opened.document.size(),14,style.mutedInk);
         style.pad(label,20,6); root.addView(label);
         edit=new EditText(this); edit.setGravity(Gravity.TOP|Gravity.START); edit.setTextSize(session.font);
         edit.setInputType(android.text.InputType.TYPE_CLASS_TEXT|android.text.InputType.TYPE_TEXT_FLAG_MULTI_LINE|
             android.text.InputType.TYPE_TEXT_FLAG_NO_SUGGESTIONS);
         edit.setImeOptions(android.view.inputmethod.EditorInfo.IME_FLAG_NO_PERSONALIZED_LEARNING);
         edit.setImportantForAutofill(View.IMPORTANT_FOR_AUTOFILL_NO_EXCLUDE_DESCENDANTS);
-        edit.setHint("문단 내용"); edit.setTextColor(INK); edit.setBackground(style.surface(WHITE,14)); style.pad(edit,16,15);
+        edit.setHint("문단 내용"); edit.setTextColor(style.ink); edit.setBackground(style.surface(style.page,14)); style.pad(edit,16,15);
         edit.setFilters(new InputFilter[]{new InputFilter.LengthFilter(DocumentFile.BLOCK_LIMIT),
             (src,start,end,dest,dstart,dend)->{
                 String plain=src.subSequence(start,end).toString(); String clean=plain.replaceAll("[\\r\\n\\t]+"," ");

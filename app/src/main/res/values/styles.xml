@@ -5,11 +5,13 @@
     <string name="match_count">검색 결과 %1$d개</string>
     <style name="AppTheme" parent="android:style/Theme.Material.Light.NoActionBar">
         <item name="android:fontFamily">sans</item>
-        <item name="android:colorAccent">#285E50</item>
+        <item name="android:colorAccent">@color/accent</item>
+        <item name="android:textColorHighlight">@color/selection</item>
+        <item name="android:textColorHint">@color/muted_ink</item>
         <item name="android:windowLightStatusBar">true</item>
-        <item name="android:statusBarColor">#F7F6F0</item>
-        <item name="android:navigationBarColor">#F7F6F0</item>
-        <item name="android:windowBackground">#F7F6F0</item>
+        <item name="android:statusBarColor">@color/canvas</item>
+        <item name="android:navigationBarColor">@color/canvas</item>
+        <item name="android:windowBackground">@color/canvas</item>
         <item name="android:windowActionModeOverlay">true</item>
     </style>
 </resources>
